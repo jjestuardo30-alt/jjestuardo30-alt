@@ -1,4 +1,4 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=4f8ef7&height=200&section=header&text=Julio%20Arango&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=DAM%20Student%20%7C%20Java%20%7C%20HTML%20%7C%20CSS&descSize=18&descAlignY=75)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=1a3a8f&height=220&section=header&text=Julio%20Arango&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=DAM%20Student%20%7C%20Java%20%7C%20HTML%20%7C%20CSS&descSize=20&descAlignY=78&descColor=ffffff)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=4F8EF7&width=500&lines=Estudiante+de+DAM;Apasionado+por+el+desarrollo+web;Buscando+mis+primeras+pr%C3%A1cticas)](https://git.io/typing-svg)
 
@@ -35,4 +35,4 @@ Busco prácticas para adquirir experiencia real en programación y bases de dato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Julio%20Arango-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/julio-arango-72a270342)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=4f8ef7&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=1a3a8f&height=100&section=footer)
