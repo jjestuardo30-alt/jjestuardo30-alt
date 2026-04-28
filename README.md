@@ -19,7 +19,13 @@ Busco prácticas para adquirir experiencia real en programación y bases de dato
 
 ## 📂 Proyectos
 
-*Próximamente...*
+## 📂 Proyectos
+
+| Proyecto | Descripción | Tech |
+|----------|-------------|------|
+| [CV Web](https://github.com/jjestuardo30-alt/cv-julio-arango) | Currículum web con diseño responsive, animaciones CSS y modo impresión | HTML · CSS |
+| [Code of Thrones](https://github.com/jjestuardo30-alt/Code-of-Thrones) | Simulador de combate en Java con POO, herencia e interfaces | Java |
+| [Travel Dashboard](https://github.com/jjestuardo30-alt/Travel-Dashboard) | Dashboard de viajes con clima y conversión de moneda en tiempo real | HTML · CSS · JS |
 
 ---
 
