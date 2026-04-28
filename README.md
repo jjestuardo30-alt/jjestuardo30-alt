@@ -17,7 +17,6 @@ Busco prácticas para adquirir experiencia real en programación y bases de dato
 
 ---
 
-## 📂 Proyectos
 
 ## 📂 Proyectos
 
