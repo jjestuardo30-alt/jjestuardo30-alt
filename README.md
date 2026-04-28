@@ -1,6 +1,6 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=1a3a8f&height=220&section=header&text=Julio%20Arango&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=DAM%20Student%20%7C%20Java%20%7C%20HTML%20%7C%20CSS&descSize=20&descAlignY=78&descColor=ffffff)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=1a3a8f&height=220&section=header&text=Julio%20Arango&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=DAM%20Student%20%7C%20Java%20%7C%20HTML%20%7C%20CSS&descSize=20&descAlignY=65&descColor=ffffff)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=4F8EF7&width=500&lines=Estudiante+de+DAM;Apasionado+por+el+desarrollo+web;Buscando+mis+primeras+pr%C3%A1cticas)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=10308f&width=600&lines=Estudiante+de+DAM;Apasionado+por+el+desarrollo+de+software;Buscando+mis+primeras+pr%C3%A1cticas)](https://git.io/typing-svg)
 
 
 Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM) en La Salle Gràcia.
